@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-12",
+  "actus": [
+    {
+      "id": "aibrief",
+      "niveau": 2,
+      "theme": "Plateformes pub",
+      "titre": "AI Brief de Google s'ouvre au français",
+      "meta": "Bêta fermée, annoncée le 23 septembre",
+      "clair": "AI Brief permet d'orienter AI Max avec ses propres mots : contexte de l'activité, audiences visées, messages clés. La bêta fermée s'étend à de nouvelles langues, dont le français.",
+      "pour": "Les messages que vous donnez à Google deviennent une matière à rédiger : ce que l'annonceur dit de lui-même guidera les annonces générées.",
+      "afaire": "Regarder si AI Brief apparaît dans un compte Google Ads suivi. Google promet les détails et les dates de disponibilité d'ici la fin de l'année.",
+      "sources": [
+        {
+          "label": "Blog Google France",
+          "url": "https://blog.google/intl/fr-fr/nouveautes-produits/soutien-aux-entreprises/nous-etendons-ai-brief-a-de-nouvelles-langues-et-introduisons-un-nouveau-rapport-pour-ai-max/"
+        }
+      ]
+    },
+    {
+      "id": "aimax",
+      "niveau": 3,
+      "theme": "Plateformes pub",
+      "titre": "Un rapport AI Max pour suivre le parcours d'une annonce",
+      "meta": "Annoncé le 23 septembre",
+      "clair": "Le nouvel outil de reporting de Google Ads réunit les mots-clés qui ont déclenché l'annonce, les contenus affichés et la page consultée sur le site.",
+      "pour": "On pourra relier un texte d'annonce à la page où arrive la personne, et voir si les deux se répondent.",
+      "sources": [
+        {
+          "label": "Blog Google France",
+          "url": "https://blog.google/intl/fr-fr/nouveautes-produits/soutien-aux-entreprises/nous-etendons-ai-brief-a-de-nouvelles-langues-et-introduisons-un-nouveau-rapport-pour-ai-max/"
+        }
+      ]
+    },
+    {
+      "id": "arpp",
+      "niveau": 3,
+      "theme": "Règles",
+      "titre": "Influence : moins de manquements chez les créateurs certifiés",
+      "meta": "Observatoire ARPP 2026, publié le 1er octobre",
+      "chiffre": "10 % contre 18 %",
+      "clair": "Sur près de 25 000 contenus (finance, beauté, jeux d'argent, alimentation), 10 % des créateurs certifiés manquent à l'exigence de transparence, contre 18 % des non-certifiés. En 2025, c'était 13 % et 39 %.",
+      "pour": "La mention claire d'une collaboration reste le point surveillé en priorité dans les contenus d'influence.",
+      "sources": [
+        {
+          "label": "CB News",
+          "url": "https://www.cbnews.fr/node/103515"
+        }
+      ]
+    }
+  ],
+  "guetter": [
+    {
+      "rubrique": "plateformes-pub",
+      "nouveau": "AI Brief de Google s'ouvre au français, en bêta fermée.",
+      "actu": "aibrief"
+    },
+    {
+      "rubrique": "regles",
+      "nouveau": "L'ARPP publie son Observatoire de l'influence 2026.",
+      "actu": "arpp"
+    }
+  ]
+}
